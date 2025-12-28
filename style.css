@@ -1,0 +1,57 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.main {
+    background-color: rgb(129, 126, 126);
+    height: 730px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.weather-form {
+    background-color: rgb(51, 45, 45);
+    text-align: center;
+    padding: 50px;
+    border-radius: 6px;
+}
+
+h1 {
+    color: white;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 40px;
+    margin-bottom: 30px;
+}
+
+.input-text {
+    font-size: 20px;
+    margin: 20px 10px 10px 0px;
+    padding: 10px;
+    border: none;
+    border-radius: 3px;
+}
+
+input:focus {
+    outline: none;
+}
+
+.weather-data {
+    color: white;
+    font-size: 20px;
+    line-height: 1.5;
+    margin-top: 10px;
+    font-family: sans-serif;
+}
+
+.submit-btn {
+    background-color: rgb(15, 172, 15);
+    font-size: 20px;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    padding: 10px;
+    cursor: pointer;
+}
